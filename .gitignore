@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+.build/
+
+# Local machine config
+local.properties
+/local.properties
+
+# Android build outputs
+*.apk
+*.ap_
+*.aab
+*.aar
+*.idsig
+**/release/
+**/outputs/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys and secrets
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Firebase / Google service account secrets
+service-account*.json
+firebase-service-account*.json

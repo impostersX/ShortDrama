@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "572359270716",
+    "project_id": "short-drama-d14b4",
+    "storage_bucket": "short-drama-d14b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572359270716:android:f119706276418dd1f2be39",
+        "android_client_info": {
+          "package_name": "com.short.tv.box.drama.shortquick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeRsrJrD1ll7K7xiv6SgeHLQfNfF15Aao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

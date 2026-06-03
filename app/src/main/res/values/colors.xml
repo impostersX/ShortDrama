@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#8B7CFF</color>
+    <color name="purple">#6C5CE7</color>
+    <color name="purple_500">#6C5CE7</color>
+    <color name="purple_700">#352B8C</color>
+    <color name="teal_200">#00E5FF</color>
+    <color name="teal_700">#0097A7</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="color_65636B">#7F91A3</color>
+    <color name="color_818181">#A6B3C0</color>
+    <color name="color_2A2A2A">#102531</color>
+    <color name="color_787B83">#8FA2B4</color>
+    <color name="color_303030">#183543</color>
+    <color name="red">#00E5FF</color>
+    <color name="blue">#B6FF3B</color>
+
+    <color name="color_transparent">#00000000</color>
+    <color name="color_start">#00E5FF</color>
+    <color name="color_center">#45F3C4</color>
+    <color name="color_end">#B6FF3B</color>
+    <color name="color_background">#03161E</color>
+    <color name="color_background_dialog">#08242F</color>
+
+    <color name="color_text">#B6FF3B</color>
+    <color name="color_main">#00E5FF</color>
+
+    <color name="color_correct">#B6FF3B</color>
+    <color name="color_divider">#1F000000</color>
+    <color name="color_shimmer">#163342</color>
+
+    <color name="color_white_50">#80FFFFFF</color>
+    <color name="color_black_50">#80000000</color>
+</resources>
